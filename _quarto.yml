@@ -57,7 +57,7 @@ website:
           - href: content/SI coord/Meetings.qmd
           - href: Meetings
       - href: content/FieldMethods.qmd
-        text: "Field Methods"
+        text: Field Methods
       - href: content/DataManagement.qmd
         text: Data Management
       - href: content/Hardware.qmd
